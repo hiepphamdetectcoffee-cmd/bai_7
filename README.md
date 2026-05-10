@@ -1,11 +1,33 @@
-<div align="center">
+# Giải Phương Trình
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Ứng dụng web giúp giải phương trình bậc nhất (Ax + B = 0) và phương trình bậc hai (Ax² + Bx + C = 0).
 
-  <h1>Built with AI Studio</h2>
+## Tính năng
+- Giải phương trình bậc nhất một ẩn.
+- Giải phương trình bậc hai một ẩn.
+- Giao diện thân thiện, dễ sử dụng.
+- Thông báo khi xóa dữ liệu.
+- Xử lý kết quả qua hai màn hình (View và Logic).
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## Công nghệ sử dụng
+- React / TypeScript
+- Tailwind CSS
+- Motion (for animations)
+- Vite
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Cài đặt và Chạy ứng dụng
 
-</div>
+1. Cài đặt các phụ thuộc:
+```bash
+npm install
+```
+
+2. Chạy ứng dụng ở chế độ phát triển:
+```bash
+npm run dev
+```
+
+3. Xây dựng ứng dụng cho sản xuất:
+```bash
+npm run build
+```
